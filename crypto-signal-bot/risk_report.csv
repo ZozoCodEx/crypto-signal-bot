@@ -1798,3 +1798,4 @@ timestamp,balance,daily_pnl,daily_loss_percent,open_trades,exposure,consecutive_
 2027-01-01T18:33:00.205073+00:00,1000.0,0.0,0.0,0,0.0,0,True,Risk checks passed
 2027-01-02T00:13:02.925374+00:00,1000.0,0.0,0.0,0,0.0,0,True,Risk checks passed
 2027-01-02T06:17:44.605778+00:00,1000.0,0.0,0.0,0,0.0,0,True,Risk checks passed
+2027-01-02T13:58:09.965791+00:00,1000.0,0.0,0.0,0,0.0,0,True,Risk checks passed
